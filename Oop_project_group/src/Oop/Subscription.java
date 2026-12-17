@@ -1,19 +1,17 @@
 package Oop;
 
-import java.time.LocalDate;
-
 public class Subscription {
-    String id;
+    int id;
     String name;
     String category;
     String cycle;
     double price;
-    LocalDate nextDate;
+    String nextDate;
     String status;
     boolean deleted;
 
-    public Subscription(String id, String name, String category, String cycle,
-                        double price, LocalDate nextDate, String status, boolean deleted) {
+    public Subscription(int id, String name, String category, String cycle,
+                        double price, String nextDate, String status, boolean deleted) {
         this.id = id;
         this.name = name;
         this.category = category;
